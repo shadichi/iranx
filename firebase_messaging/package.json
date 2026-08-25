@@ -1,0 +1,17 @@
+{
+  "name": "fcm-service-worker",
+  "version": "1.0.0",
+  "description": "fcm service worker",
+  "scripts": {
+    "build": "esbuild firebase-messaging-sw.ts --outdir=../web --bundle --minify --format=esm"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "firebase": "9.10.0",
+    "query-string": "^8.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.15.10"
+  }
+}

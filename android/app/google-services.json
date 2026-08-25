@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "151399667682",
+    "project_id": "irxpaliz",
+    "storage_bucket": "irxpaliz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:151399667682:android:f9d755ac784afb2444cbbb",
+        "android_client_info": {
+          "package_name": "com.iranexchange.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC66aochidl0-aXhgRI14opCNqWzOjLbwA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,1 @@
+enum ModeOfGetOTP { sms, call }

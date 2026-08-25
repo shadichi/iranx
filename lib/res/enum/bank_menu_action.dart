@@ -1,0 +1,1 @@
+enum BankMenuAction { edit, setDefault }

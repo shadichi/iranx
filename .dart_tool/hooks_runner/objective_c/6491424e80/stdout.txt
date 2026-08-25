@@ -1,0 +1,44 @@
+Running `(cd /Users/paliz1/.pub-cache/hosted/pub.dev/objective_c-9.4.1/; ANDROID_HOME=/Users/paliz1/Library/Android/sdk TMPDIR=/var/folders/df/k2_nvvkn3l9bn67bnrzbb3p80000gp/T/ ANDROID_NDK_ROOT=/Users/paliz1/Library/Android/sdk/ndk/28.2.13676358 PATH=/Applications/Xcode.app/Contents/SharedFrameworks/SwiftBuild.framework/Versions/A/PlugIns/SWBBuildService.bundle/Contents/PlugIns/SWBUniversalPlatformPlugin.bundle/Contents/Frameworks/SWBUniversalPlatform.framework/Resources:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/bin:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/usr/bin:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/usr/local/bin:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/local/bin:/Applications/Xcode.app/Contents/Developer/usr/bin:/Applications/Xcode.app/Contents/Developer/usr/local/bin:/Users/paliz1/Library/Application Support/Code/User/globalStorage/github.copilot-chat/debugCommand:/Users/paliz1/Library/Application Support/Code/User/globalStorage/github.copilot-chat/copilotCli:/Users/paliz1/Flutter SDK/flutter/bin/:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/usr/local/go/bin:/opt/homebrew/bin:/Users/paliz1/Flutter SDK/flutter/bin HOME=/Users/paliz1 ANDROID_NDK_HOME=/Users/paliz1/Library/Android/sdk/ndk/28.2.13676358 /Users/paliz1/Flutter SDK/flutter/bin/cache/dart-sdk/bin/dart --packages=/Users/paliz1/Projects/iranexchange/src/.dart_tool/package_config.json /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/objective_c/6491424e80/hook.dill --config=/Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/objective_c/6491424e80/input.json )`.
+INFO: 2026-08-22 09:43:41.285639: Using compiler /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang from BuildInput.cCompiler.cc.
+
+INFO: 2026-08-22 09:43:41.289716: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios-simulator -mios-version-min=13 -c /Users/paliz1/.pub-cache/hosted/pub.dev/objective_c-9.4.1/src/include/dart_api_dl.c -fpic -gline-tables-only -I src -o /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/include/dart_api_dl.c.o
+
+INFO: 2026-08-22 09:43:41.291110: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios-simulator -mios-version-min=13 -x objective-c -fobjc-arc -c /Users/paliz1/.pub-cache/hosted/pub.dev/objective_c-9.4.1/src/observer.m -fpic -gline-tables-only -I src -o /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obINFO: 2026-08-22 09:43:41.291287: Running: /INFO: 2026-08-22 09:43:41.291007: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios-simulator -mios-version-min=13 -x objective-c -fobjc-arc -c /Users/paliz1/.pub-cache/hosted/pub.dev/objective_c-9.4.1/src/objective_c.m -fpic -gline-tables-only -I src -o /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/objective_c.m.o
+
+tions/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios-simulator -mios-version-min=13 -x objective-c -fobjc-arc -c /Users/paliz1/.pub-cache/hosted/pub.dev/objective_c-9.4.1/src/objective_c_bindings_generated.m -fpic -gline-tables-only -I src -o /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/objective_c_bindings_generated.m.o
+
+INFO: 2026-08-22 09:43:41.368637: 
+INFO: 2026-08-22 09:43:41.368728: 
+INFO: 2026-08-22 09:43:41.368754: Generated /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/include/dart_api_dl.c.o
+
+INFO: 2026-08-22 09:43:41.377343: 
+INFO: 2026-08-22 09:43:41.377418: 
+INFO: 2026-08-22 09:43:41.377492: Generated /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/objective_c.c.o
+
+INFO: 2026-08-22 09:43:41.424628: 
+INFO: 2026-08-22 09:43:41.424695: 
+INFO: 2026-08-22 09:43:41.424717: Generated /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/observer.m.o
+
+INFO: 2026-08-22 09:43:41.429037: 
+INFO: 2026-08-22 09:43:41.429084: 
+INFO: 2026-08-22 09:43:41.429135: Generated /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/protocol.m.o
+
+INFO: 2026-08-22 09:43:41.622456: 
+INFO: 2026-08-22 09:43:41.622514: 
+INFO: 2026-08-22 09:43:41.622533: Generated /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/ns_number.m.o
+
+INFO: 2026-08-22 09:43:41.631959: 
+INFO: 2026-08-22 09:43:41.632079: 
+INFO: 2026-08-22 09:43:41.632103: Generated /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/objective_c.m.o
+
+INFO: 2026-08-22 09:43:41.637677: 
+INFO: 2026-08-22 09:43:41.637737: 
+INFO: 2026-08-22 09:43:41.637757: Generated /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/input_stream_adapter.m.o
+
+INFO: 2026-08-22 09:43:41.665018: Running: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -shared -Wl,-encryptable -undefined dynamic_lookup -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios-simulator -mios-version-min=13 /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/include/dart_api_dl.c.o /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/objective_c.c.o /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/input_stream_adapter.m.o /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/objective_c.m.o /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/observer.m.o /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/ns_number.m.o /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/protocol.m.o /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/obj/src/objective_c_bindings_generated.m.o -o /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/objective_c.dylib
+
+INFO: 2026-08-22 09:43:41.749965: 
+INFO: 2026-08-22 09:43:41.750012: ld: warning: -undefined dynamic_lookup is deprecated on iOS-simulator
+
+INFO: 2026-08-22 09:43:41.750021: Generated /Users/paliz1/Projects/iranexchange/src/.dart_tool/hooks_runner/shared/objective_c/build/6491424e80/objective_c.dylib
+

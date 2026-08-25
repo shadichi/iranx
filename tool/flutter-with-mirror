@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+
+# Runs Flutter with this project's Pub mirror.
+export PUB_HOSTED_URL="https://registry1.paliz.org/repository/pub/"
+
+exec flutter "$@"

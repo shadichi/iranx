@@ -1,0 +1,18 @@
+# Required environment variables
+# One variable per line.
+# Lines starting with # and empty lines are ignored.
+
+SERVER_TYPE
+BASE_URL
+WALLET_URL
+SHARED_STORAGE_URL
+GOFTINO_URL
+REFERRAL_CODE_REGISTER_URL
+SURVEY_URL
+STRAPI_URL
+CRYPTO_URL
+CAS_URL
+AR_CAPTCHA_DOMAIN
+CLIENT_ID
+SECRET_KEY
+AR_CAPTCHA_SITE_KEY

@@ -1,0 +1,58 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - lib/controllers/routes/router_config.dart
+    - lib/controllers/utils/download_manager_controller.dart
+  errors:
+    constant_identifier_names: ignore
+    depend_on_referenced_packages: ignore
+  plugins:
+    - dart_code_linter
+
+linter:
+  rules:
+    require_trailing_commas: true
+    implementation_imports: false
+    prefer_relative_imports: true
+    prefer_const_constructors: true
+    prefer_const_declarations: true
+    prefer_initializing_formals: false
+
+dart_code_linter:
+  extends:
+    - package:dart_code_metrics_presets/all.yaml
+  metrics:
+    number-of-parameters:
+      threshold: 3
+    maximum-nesting-level:
+      threshold: 6
+
+  metrics-exclude:
+    - lib/res/common/universal_converter.dart
+    - lib/controllers/routes/app_navigator.dart
+    - lib/I10n/app_translations.dart
+    - lib/res/assets.dart
+    - lib/controllers/routes/route_helper.dart
+    - lib/controllers/routes/router_config.dart
+    - lib/controllers/utils/download_manager_controller.dart
+    - lib/controllers/utils/web_url_launcher_controller.dart
+    - lib/widgets/common/snack_bars.dart
+  rules:
+    # - avoid-dynamic
+    - avoid-unused-parameters
+    - avoid-nested-conditional-expressions:
+        acceptable-level: 3
+
+  rules-exclude:
+    - lib/controllers/routes/route_helper.dart
+    - lib/controllers/utils/web_url_launcher_controller.dart
+    - lib/controllers/utils/download_manager_controller.dart
+    - lib/res/common/universal_converter.dart
+    - lib/controllers/routes/app_navigator.dart
+    - lib/controllers/routes/router_config.dart
+    - lib/widgets/common/snack_bars.dart
+
+  anti-patterns:
+    - long-method
+    - long-parameter-list

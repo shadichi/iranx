@@ -1,0 +1,20 @@
+# Loaded by lefthook before hooks run. GUI git clients (Cursor, VS Code, etc.)
+# use a minimal PATH and do not source ~/.zshrc.
+
+if [ -n "${FLUTTER_ROOT:-}" ] && [ -x "${FLUTTER_ROOT}/bin/flutter" ]; then
+  PATH=$PATH:${FLUTTER_ROOT}/bin
+fi
+
+for dir in \
+  "${HOME}/Development/FlutterSDK/flutter/bin" \
+  "${HOME}/development/flutter/bin" \
+  "${HOME}/flutter/bin" \
+  "${HOME}/fvm/default/bin"
+do
+  if [ -x "${dir}/flutter" ]; then
+    PATH=$PATH:${dir}
+    break
+  fi
+done
+
+export PATH
