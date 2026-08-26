@@ -65,8 +65,8 @@ u=$.r
 if(u==null)u=$.r=C.k
 return new B.a9L(x,w,new A.cu(C.an,v),new A.cu(C.an,v),new A.cu(C.an,v),new A.Ns(u.L("server_iran_exchange",y.b),A.mp(-1)))}}
 B.a9L.prototype={
-bbW(){A.ko("qrCodeScannerScreen",new A.IX(A.m("scan_wallet"),null),!1,y.m).aE(new B.bL4(this),y.F)},
-aym(d){if(this.f)return null
+bbX(){A.ko("qrCodeScannerScreen",new A.IX(A.m("scan_wallet"),null),!1,y.m).aE(new B.bL4(this),y.F)},
+ayn(d){if(this.f)return null
 if(d.length===0)return A.m("enter_crypto_wallet_name")
 return null},
 ask(d,e){var x,w
@@ -75,13 +75,13 @@ if(d.w&&d.x!=null){x=d.x
 x.toString
 w=A.bn(x,!0,!1,!1)
 if(!w.b.test(e))return A.m("crypto_wallet_memo_not_valid")}return null},
-ayl(d,e){var x
+aym(d,e){var x
 if(this.f)return null
 if(e.length===0)return A.m("enter_wallet_address")
 x=A.bn(d.c,!0,!1,!1)
 if(!x.b.test(e))return A.m("crypto_wallet_address_not_valid")
 return null},
-bmH(d){var x=this
+bmJ(d){var x=this
 x.as=d
 x.cx.b.sj(-1)
 x.w=x.f=!0
@@ -91,14 +91,14 @@ x.ch.fH(C.du)
 x.CW.fH(C.du)
 x.C(new B.bL8())},
 avq(d,e){this.C(new B.bLa(this,e,d))},
-a9h(d){return this.boS(d)},
-boS(d){var x=0,w=A.k(y.v),v=this
+a9h(d){return this.boU(d)},
+boU(d){var x=0,w=A.k(y.v),v=this
 var $async$a9h=A.f(function(e,f){if(e===1)return A.h(f,w)
 for(;;)switch(x){case 0:v.avq(C.b.ju(v.Q.z,new B.bL9(d)),!0)
 return A.i(null,w)}})
 return A.j($async$a9h,w)},
-V1(d){return this.bfg(d)},
-bfg(d){var x=0,w=A.k(y.v),v=this
+V1(d){return this.bfh(d)},
+bfh(d){var x=0,w=A.k(y.v),v=this
 var $async$V1=A.f(function(e,f){if(e===1)return A.h(f,w)
 for(;;)switch(x){case 0:v.C(new B.bL5(v))
 x=2
@@ -109,9 +109,9 @@ return A.j($async$V1,w)},
 SO(){var x=0,w=A.k(y.v),v,u=this,t,s,r
 var $async$SO=A.f(function(d,e){if(d===1)return A.h(e,w)
 for(;;)switch(x){case 0:r=u.ay
-if(u.aym(r.a.a)==null){t=u.at
+if(u.ayn(r.a.a)==null){t=u.at
 t.toString
-t=u.ayl(t,u.ch.a.a)!=null}else t=!0
+t=u.aym(t,u.ch.a.a)!=null}else t=!0
 if(t){x=1
 break}t=u.at
 if(t.w)if(u.ask(t,u.CW.a.a)!=null){x=1
@@ -123,7 +123,7 @@ return A.e(u.cx.MS(new A.aiN(t,s.a,u.Q.d,r.a.a,s.w,u.CW.a.a)).aE(new B.bL0(u),y.
 case 3:u.C(new B.bL1(u))
 case 1:return A.i(v,w)}})
 return A.j($async$SO,w)},
-aAp(){var x=this
+aAq(){var x=this
 x.C(new B.bLr(x))
 if(x.z)x.CW.saG("")},
 t(d){var x=this,w=null,v=A.u(d),u=new A.cz().cb(d),t=A.m("add_wallet"),s=x.x,r=$.dc(),q=x.Q==null||x.at==null||x.ay.a.a.length===0||x.ch.a.a.length===0||x.r||!x.w||!x.y?w:new B.bLo(x)
@@ -138,13 +138,13 @@ y4(){var x=0,w=A.k(y.v),v=this
 var $async$y4=A.f(function(d,e){if(d===1)return A.h(e,w)
 for(;;)switch(x){case 0:v.C(new B.ca4(v))
 x=2
-return A.e(v.d.aMu(),$async$y4)
+return A.e(v.d.aMv(),$async$y4)
 case 2:v.r=e
 v.C(new B.ca5(v))
 return A.i(null,w)}})
 return A.j($async$y4,w)},
-Tp(d){return this.b3J(d)},
-b3J(d){var x=0,w=A.k(y.v),v=this
+Tp(d){return this.b3K(d)},
+b3K(d){var x=0,w=A.k(y.v),v=this
 var $async$Tp=A.f(function(e,f){if(e===1)return A.h(f,w)
 for(;;)switch(x){case 0:v.C(new B.ca2(v))
 x=2
@@ -167,7 +167,7 @@ v=t.r
 u=v==null
 if(!u){v=J.hJ(v)
 v=v===!0}else v=!1
-return A.e7(s,x,s,s,r.k2,!0,p,s,!1,q,s,s,s,new B.cac(t),s,s,s,s,!0,s,!0,new B.cad(t),s,s,u,w,v,!1,new B.cae(),!1,new B.caf(),s,t.gb6X(),s)}}
+return A.e7(s,x,s,s,r.k2,!0,p,s,!1,q,s,s,s,new B.cac(t),s,s,s,s,!0,s,!0,new B.cad(t),s,s,u,w,v,!1,new B.cae(),!1,new B.caf(),s,t.gb6Y(),s)}}
 B.at3.prototype={
 t(d){var x,w,v,u=null,t=A.u(d),s=C.p.q(0,5),r=$.ap(),q=r.q(0,2),p=t.ax,o=p.RG,n=o==null,m=A.dR(n?p.k2:o,1),l=C.au.q(0,3),k=p.b,j=C.p.q(0,5),i=r.q(0,1.5)
 j=A.W(u,A.c3(A.W(u,u,C.j,u,u,new A.a3(n?p.k2:o,u,u,i,u,u,u,C.n),u,48,u,j,u,u,u,u),u,u),C.j,u,u,new A.a3(k,u,u,u,u,u,u,C.bb),u,43,u,u,u,u,u,43)
@@ -296,7 +296,7 @@ if(t){s=j.p
 if(s==null)s=j.k3}else s=u
 r=l.at
 r.toString
-v=A.a([C.dt,new A.ao(x,A.es(o,o,o,w,o,s,!0,l.ayl(r,w.a.a),o,o,o,o,o,o,C.aS,v,o,1,1,!1,!1,new B.bLi(l),o,o,o,d,o,!1,o,A.S(A.a([C.Y,A.bz(!1,$.ap(),!0,A.aE(C.wZ,j.b,o,o,24),o,!0,o,o,o,o,o,o,o,o,o,new B.bLj(l),o,o,o,o,o,o,o)],n),C.f,o,C.i,C.C,0,o),o,new A.bx(new B.bLk(l,k),o),o,o,o,o),o)],n)
+v=A.a([C.dt,new A.ao(x,A.es(o,o,o,w,o,s,!0,l.aym(r,w.a.a),o,o,o,o,o,o,C.aS,v,o,1,1,!1,!1,new B.bLi(l),o,o,o,d,o,!1,o,A.S(A.a([C.Y,A.bz(!1,$.ap(),!0,A.aE(C.wZ,j.b,o,o,24),o,!0,o,o,o,o,o,o,o,o,o,new B.bLj(l),o,o,o,o,o,o,o)],n),C.f,o,C.i,C.C,0,o),o,new A.bx(new B.bLk(l,k),o),o,o,o,o),o)],n)
 if(l.at.w){x=C.p.q(0,4)
 s=l.z
 r=A.m("wallet_tag")
@@ -309,12 +309,12 @@ w=C.p.q(0,4)
 p=l.z
 s=j.ry
 if(s==null){s=j.p
-if(s==null)s=j.k3}C.b.A(v,A.a([C.dt,new A.ao(x,r,o),new A.ao(w,A.S(A.a([new A.ah(20,o,A.aku(o,o,o,new B.bLm(l),o,new A.aO(s,1.5,C.z,-1),p,C.js),o),C.aB,new A.cE(1,C.am,A.bz(!1,o,!0,A.y(A.m("i_dont_have_memo"),o,o,o,o,k.ok.Q,o,o,o),o,!0,o,o,C.w,o,o,o,o,o,o,l.gbwP(),o,o,o,o,C.w,o,o),o)],n),C.f,o,C.i,C.h,0,o),o)],n))}v.push(C.dt)
+if(s==null)s=j.k3}C.b.A(v,A.a([C.dt,new A.ao(x,r,o),new A.ao(w,A.S(A.a([new A.ah(20,o,A.aku(o,o,o,new B.bLm(l),o,new A.aO(s,1.5,C.z,-1),p,C.js),o),C.aB,new A.cE(1,C.am,A.bz(!1,o,!0,A.y(A.m("i_dont_have_memo"),o,o,o,o,k.ok.Q,o,o,o),o,!0,o,o,C.w,o,o,o,o,o,o,l.gbwR(),o,o,o,o,C.w,o,o),o)],n),C.f,o,C.i,C.h,0,o),o)],n))}v.push(C.dt)
 x=C.p.q(0,4)
 w=l.ay
 if(t){s=j.p
 if(s==null)s=j.k3}else s=u
-r=l.aym(w.a.a)
+r=l.ayn(w.a.a)
 q=A.m("custom_title")
 p=A.m("crypto_wallet_name_desc")
 k=k.ok.y
@@ -337,7 +337,7 @@ var $async$$1=A.f(function(e,f){if(e===1)return A.h(f,w)
 for(;;)switch(x){case 0:x=d!=null?2:3
 break
 case 2:u=v.a
-u.bmH(d)
+u.bmJ(d)
 x=4
 return A.e(u.V1(d),$async$$1)
 case 4:case 3:return A.i(null,w)}})
@@ -369,7 +369,7 @@ w=u.rx
 return A.y(t,v,v,v,v,x.M(w==null?u.k3:w),v,v,v)},
 $S:67}
 B.bLj.prototype={
-$0(){return this.a.bbW()},
+$0(){return this.a.bbX()},
 $S:0}
 B.bLl.prototype={
 $1(d){var x=this.a
@@ -379,7 +379,7 @@ B.bLc.prototype={
 $0(){this.a.f=!1},
 $S:0}
 B.bLm.prototype={
-$1(d){return this.a.aAp()},
+$1(d){return this.a.aAq()},
 $S:104}
 B.bLn.prototype={
 $1(d){var x=this.a
@@ -401,8 +401,8 @@ B.ca3.prototype={
 $0(){this.a.f=!1},
 $S:0}
 B.cag.prototype={
-$1(d){return this.aLm(d)},
-aLm(d){var x=0,w=A.k(y.v),v,u=this
+$1(d){return this.aLn(d)},
+aLn(d){var x=0,w=A.k(y.v),v,u=this
 var $async$$1=A.f(function(e,f){if(e===1)return A.h(f,w)
 for(;;)switch(x){case 0:x=3
 return A.e(u.a.y4(),$async$$1)
@@ -450,7 +450,7 @@ if(x==null)x=$.r=C.k
 x.L("assets_iran_exchange",y.h)
 A.bq(d)
 if($.cg==null)A.R("IranExchangeConfig is not initialized, call IranExchangeConfigManager.init() first")
-return A.mV(null,null,"assets/images/svgs/empty_crypto_wallet.svg",A.m("still_dont_add_wallet"))},
+return A.mW(null,null,"assets/images/svgs/empty_crypto_wallet.svg",A.m("still_dont_add_wallet"))},
 $S:68}
 B.cac.prototype={
 $1(d){var x=C.p.q(0,5),w=this.a,v=w.r
@@ -487,8 +487,8 @@ break
 case 1:return A.i(v,w)}})
 return A.j($async$$0,w)},
 $S:2};(function installTearOffs(){var x=a._instance_0u
-x(B.a9L.prototype,"gbwP","aAp",0)
-x(B.adm.prototype,"gb6X","y4",1)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
+x(B.a9L.prototype,"gbwR","aAq",0)
+x(B.adm.prototype,"gb6Y","y4",1)})();(function inheritance(){var x=a.inheritMany,w=a.inherit
 x(A.F,[B.WJ,B.po])
 x(A.I,[B.a9L,B.adm])
 x(A.dh,[B.bL4,B.bL9,B.bL6,B.bL0,B.bLq,B.bLp,B.bLe,B.bLg,B.bLi,B.bLl,B.bLm,B.bLn,B.cag,B.caa,B.cae,B.cad,B.caf,B.cac])
@@ -496,8 +496,8 @@ x(A.dZ,[B.bL2,B.bL3,B.bL8,B.bLa,B.bL5,B.bL7,B.bL_,B.bL1,B.bLr,B.bLo,B.bLf,B.bLd,
 x(A.eM,[B.bLh,B.ca9,B.ca8])
 w(B.at3,A.a4)})()
 A.dg(b.typeUniverse,JSON.parse('{"WJ":{"F":[],"d":[]},"a9L":{"I":["WJ"]},"po":{"F":[],"d":[]},"adm":{"I":["po"]},"at3":{"a4":[],"d":[]}}'))
-var y={h:A.V("hK"),j:A.V("G1"),u:A.V("x<d>"),F:A.V("aN"),b:A.V("ng"),w:A.V("n"),e:A.V("uD"),m:A.V("@"),v:A.V("~")};(function constants(){D.a2q=new B.WJ(null)
+var y={h:A.V("hK"),j:A.V("G1"),u:A.V("x<d>"),F:A.V("aN"),b:A.V("nh"),w:A.V("n"),e:A.V("uD"),m:A.V("@"),v:A.V("~")};(function constants(){D.a2q=new B.WJ(null)
 D.agG=new A.aC(0,24,0,0)
 D.ake=new A.eu(C.cW,24,null,null,null)
 D.bcj=new B.at3(null)})()};
-(a=>{a["6VfUkpdZRZ5AQ6GpvE8CFvY6An4="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["v4MhO2fnK4u4KAZR6hZIU/1gRPg="]=a.current})($__dart_deferred_initializers__);

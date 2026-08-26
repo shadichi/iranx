@@ -7,7 +7,7 @@ if(w==null)w=$.r=B.k
 w=w.L("crypto_calculator",x.u)
 v=$.aw()
 u=x.B
-u=new C.a0z(w,new A.cu(B.an,v),new A.cu(B.an,v),A.uo(B.b4,x.y),A.a([],x.z),A.d0(null,null,null,x.X,x.x),new A.bG(u),new A.bG(u),!1,!1)
+u=new C.a0z(w,new A.cu(B.an,v),new A.cu(B.an,v),A.uo(B.b4,x.y),A.a([],x.z),A.d_(null,null,null,x.X,x.x),new A.bG(u),new A.bG(u),!1,!1)
 u.eh()
 return u},
 a0z:function a0z(d,e,f,g,h,i,j,k,l,m){var _=this
@@ -80,7 +80,7 @@ t=u.cx.a.a
 t=A.M(A.cx(A.bv(t,",",""),B.af),!1,x.H)
 if(t==null)t=0
 $.J()
-s=new A.ac($.aD().a).acz(r.aG7())
+s=new A.ac($.aD().a).acz(r.aG8())
 if(s==null)s=0
 r.Ju(B.d.ap(t*0.0241125,s),!0)
 r.Dh(!0)
@@ -147,14 +147,14 @@ A.b9(s.fx,t,B.H)}u.C(new C.ckR(u))
 return A.i(null,v)}})
 return A.j($async$Oc,v)},
 t(d){var w=this,v=null
-return A.e7(A.yT(d,!1,D.btT,!0,!1,!0,new C.ckM(w),v,A.m("tether_gold"),0),v,v,v,v,!1,!1,v,!1,v,v,v,v,new C.ckN(),v,v,v,v,!0,v,!1,v,v,v,!1,w.f,!1,!1,new C.ckO(),!1,v,new C.ckP(w),w.gbDp(),v)}}
+return A.e7(A.yT(d,!1,D.btT,!0,!1,!0,new C.ckM(w),v,A.m("tether_gold"),0),v,v,v,v,!1,!1,v,!1,v,v,v,v,new C.ckN(),v,v,v,v,!0,v,!1,v,v,v,!1,w.f,!1,!1,new C.ckO(),!1,v,new C.ckP(w),w.gbDr(),v)}}
 C.a85.prototype={
 N(){$.J()
 var w=$.r
 if(w==null)w=$.r=B.k
 return new C.afL(w.L("gold_crypto_calculator",x._))}}
 C.afL.prototype={
-bgA(){var w,v="error",u=this.d,t=B.e.bs(u.cy.a.a)
+bgB(){var w,v="error",u=this.d,t=B.e.bs(u.cy.a.a)
 if(B.e.bs(u.cx.a.a).length===0){u=A.m(v)
 t=x.N
 A.b9(A.d7("please_enter_currency_amount",A.N(["currency",A.m("tether_gold")],t,t)),u,B.H)}else if(t.length===0){u=A.m(v)
@@ -165,7 +165,7 @@ t=A.bE().d
 t===$&&A.b()
 w=x.N
 A.dz(A.N(["source",t.c.gbN().k(0),"isComeFromCalculator","true"],w,w),"/trade/"+u)}},
-gbNg(){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,a0=e.c
+gbNi(){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,a0=e.c
 a0.toString
 w=A.u(a0)
 a0=e.d
@@ -204,8 +204,8 @@ if(n){o=p.p
 if(o==null)o=p.k3}f=A.b8N(A.S(A.a([B.b8,t,B.Y,A.W(d,d,B.j,o,d,d,d,55,d,d,d,d,d,1)],f),B.f,d,B.X,B.C,0,d),0.5)
 o=p.rx
 t=o==null?p.k3:o
-return A.es(d,d,d,a0.cx,A.lx(d,d,d,B.jY,d,d,"",new A.cQ(4,j,new A.aO(i,1,B.z,-1)),!0,new A.cQ(4,q,new A.aO(m,1,B.z,-1)),d,d,d,d,d,d,d,d,d,d,d,new A.cQ(4,l,new A.aO(k,1,B.z,-1)),new A.cQ(4,r,new A.aO(h,1,B.z,-1)),d,d,d,d,d,d,d,s,u,B.R,d,d,d,d,d,d,d,d,!0,!0,!1,d,f,t,d,d,d,d,d,d,d,d,d,d,d),d,!0,d,d,d,d,d,A.a([A.cxD(e.e)],x.V),d,B.fD,d,d,1,1,!1,!1,new C.ckE(e),new C.ckF(e),d,d,v,d,!1,d,d,d,d,d,d,B.R,d)},
-gbQ3(){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=this,a0=null,a1=d.c
+return A.es(d,d,d,a0.cx,A.lw(d,d,d,B.jY,d,d,"",new A.cQ(4,j,new A.aO(i,1,B.z,-1)),!0,new A.cQ(4,q,new A.aO(m,1,B.z,-1)),d,d,d,d,d,d,d,d,d,d,d,new A.cQ(4,l,new A.aO(k,1,B.z,-1)),new A.cQ(4,r,new A.aO(h,1,B.z,-1)),d,d,d,d,d,d,d,s,u,B.R,d,d,d,d,d,d,d,d,!0,!0,!1,d,f,t,d,d,d,d,d,d,d,d,d,d,d),d,!0,d,d,d,d,d,A.a([A.cxD(e.e)],x.V),d,B.fD,d,d,1,1,!1,!1,new C.ckE(e),new C.ckF(e),d,d,v,d,!1,d,d,d,d,d,d,B.R,d)},
+gbQ5(){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=this,a0=null,a1=d.c
 a1.toString
 w=A.u(a1)
 a1=A.m("amount_to_toman")
@@ -247,21 +247,21 @@ if(t==null)t=r.k3}else t=q
 e=A.b8N(A.S(A.a([B.b8,v,B.Y,A.W(a0,a0,B.j,t,a0,a0,a0,55,a0,a0,a0,a0,a0,1)],e),B.f,a0,B.X,B.C,0,a0),0.5)
 t=r.rx
 v=t==null?r.k3:t
-v=A.lx(a0,a0,a0,B.jY,a0,a0,"",new A.cQ(4,l,new A.aO(k,1,B.z,-1)),!0,new A.cQ(4,s,new A.aO(o,1,B.z,-1)),a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,new A.cQ(4,n,new A.aO(m,1,B.z,-1)),new A.cQ(4,j,new A.aO(i,1,B.z,-1)),a0,a0,a0,a0,a0,a0,a0,u,a1,B.R,a0,a0,a0,a0,a0,a0,a0,a0,!0,!0,!1,a0,e,v,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0)
+v=A.lw(a0,a0,a0,B.jY,a0,a0,"",new A.cQ(4,l,new A.aO(k,1,B.z,-1)),!0,new A.cQ(4,s,new A.aO(o,1,B.z,-1)),a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,new A.cQ(4,n,new A.aO(m,1,B.z,-1)),new A.cQ(4,j,new A.aO(i,1,B.z,-1)),a0,a0,a0,a0,a0,a0,a0,u,a1,B.R,a0,a0,a0,a0,a0,a0,a0,a0,!0,!0,!1,a0,e,v,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0)
 e=d.c
 e.toString
 return A.es(a0,a0,a0,d.d.cy,v,a0,!0,a0,a0,a0,a0,a0,A.a([new A.GJ(A.bn("^([\u06f0-\u06f9\\d]+,)?[\u06f0-\u06f9\\d]*(?:,[\u06f0-\u06f9\\d]+)*",!0,!1,!1),!0,"")],x.V),a0,B.fD,a0,a0,1,1,!1,!1,new C.ckJ(d),new C.ckK(d),a0,a0,e,a0,!1,a0,a0,a0,a0,a0,a0,B.R,a0)},
-bO2(){var w,v=null,u=this.c
+bO4(){var w,v=null,u=this.c
 u.toString
 w=A.u(u)
 if(this.d.dy==null)return A.iq(v,v,new C.ckG(),v,v,w.ax.c)
 return new A.bx(new C.ckH(this),v)},
-t(d){var w,v,u,t,s,r,q,p,o=this,n=null,m=A.u(d),l=B.p.q(0,4),k=o.gbNg(),j=m.ax,i=j.ry
+t(d){var w,v,u,t,s,r,q,p,o=this,n=null,m=A.u(d),l=B.p.q(0,4),k=o.gbNi(),j=m.ax,i=j.ry
 if(i==null){i=j.p
 j=i==null?j.k3:i}else j=i
 i=x.p
 j=A.S(A.a([A.aE(B.me,j,n,n,32)],i),B.f,n,B.a3,B.h,0,n)
-w=o.gbQ3()
+w=o.gbQ5()
 v=o.c
 v.toString
 u=A.u(v)
@@ -283,7 +283,7 @@ else{s=u.ax
 p=s.rx
 t=t.M(p==null?s.k3:p)}t=A.S(A.a([r,B.Y,A.ay(A.S(A.a([new A.cE(1,B.am,v,n),new A.cE(1,B.am,A.y(" "+q+" ",n,n,n,n,t,B.ai,n,n),n)],i),B.f,n,B.bQ,B.h,0,n),1)],i),B.f,n,B.i,B.h,0,n)
 q=$.dc()
-return new A.ao(l,A.a1(A.a([B.v,new A.bx(new C.ckB(o,m),n),B.A,k,B.v,j,new A.bx(new C.ckC(o,m),n),B.A,w,B.v,t,B.v,A.S(A.a([A.ay(A.cL(o.bO2(),o.gbgz(),q),1)],i),B.f,n,B.i,B.h,0,n),B.N],i),B.B,B.i,B.h,0,n,B.l),n)}}
+return new A.ao(l,A.a1(A.a([B.v,new A.bx(new C.ckB(o,m),n),B.A,k,B.v,j,new A.bx(new C.ckC(o,m),n),B.A,w,B.v,t,B.v,A.S(A.a([A.ay(A.cL(o.bO4(),o.gbgA(),q),1)],i),B.f,n,B.i,B.h,0,n),B.N],i),B.B,B.i,B.h,0,n,B.l),n)}}
 C.a86.prototype={
 N(){return new C.aMn(A.dN($.J(),C.cHG(),!1,"gold_crypto_calculator",x._),null,null)}}
 C.aMn.prototype={
@@ -403,8 +403,8 @@ v.a3b("")
 w=d===0?B.b4:B.dn
 v.db.sj(w)},
 $S:33};(function installTearOffs(){var w=a._instance_0u
-w(C.afM.prototype,"gbDp","Oc",0)
-w(C.afL.prototype,"gbgz","bgA",1)})();(function inheritance(){var w=a.mixinHard,v=a.inherit,u=a.inheritMany
+w(C.afM.prototype,"gbDr","Oc",0)
+w(C.afL.prototype,"gbgA","bgB",1)})();(function inheritance(){var w=a.mixinHard,v=a.inherit,u=a.inheritMany
 v(C.a0z,A.m5)
 u(A.F,[C.wO,C.a85,C.a86])
 u(A.I,[C.afM,C.afL,C.aPS])
@@ -419,4 +419,4 @@ var x=(function rtii(){var w=A.V
 return{k:w("hK"),u:w("j0"),_:w("a0z"),B:w("bG<~>"),V:w("x<uA>"),p:w("x<d>"),z:w("x<~()?>"),x:w("O<~()>"),y:w("Qw"),N:w("n"),Y:w("uD"),X:w("H?"),H:w("aU"),n:w("~")}})();(function constants(){D.bmd=new C.a85(null)
 D.bme=new C.a86(null)
 D.btT=new A.c1("tether-gold-app-bar",A.V("c1<n>"))})()};
-(a=>{a["gb0AN2PXhLToqUPeoSicp6ARoO0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["ciYPvH/XMqozJn1k9BGm8GwWpdc="]=a.current})($__dart_deferred_initializers__);

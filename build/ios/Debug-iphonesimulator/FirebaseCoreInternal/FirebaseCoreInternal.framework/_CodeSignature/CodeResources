@@ -26,11 +26,11 @@
 		</data>
 		<key>Modules/FirebaseCoreInternal.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		dG6kXXLpWRpoeod4iIsTTTkNqis=
+		HrxbQkaGxyFiYyoleOJ1KUJZbMo=
 		</data>
 		<key>Modules/FirebaseCoreInternal.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		J8s+IcV/lWEDUM3Ka3Fu7hV+xDU=
+		+6UjUk6wHr7jD/ptWxr3yZb7xnM=
 		</data>
 		<key>Modules/FirebaseCoreInternal.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>Modules/FirebaseCoreInternal.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		y3yfVMfNfHRNV+nKlQclGVry7rM=
+		upNoYTXP6/FH6XHX/7iSPipPCuM=
 		</data>
 		<key>Modules/FirebaseCoreInternal.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/FirebaseCoreInternal.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		zmsknJiVOZiUq9FiWDQV8jxRSA0=
+		ufugUdgbzeU5q7QcYDOA0XycYFs=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -95,14 +95,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5GwqeNjieXpwoH0c5NXcQWtwtBYhiYcqEjE+FvucW7o=
+			T8hVXDdSgBpuLam2gVX3zMOE668kEB4P5gRlzv/ZZow=
 			</data>
 		</dict>
 		<key>Modules/FirebaseCoreInternal.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			koGpH1Gf2gJlCLqcGWrfUfyw06vnIwjOp9gveUY1YdI=
+			Pka0xnS68VfYTb0XBI/f0ovVMwZrPGIZAvPYOaWIFd0=
 			</data>
 		</dict>
 		<key>Modules/FirebaseCoreInternal.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -123,7 +123,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Aw/PZz1xYpkC3SBduWsnRpFiTx8uY7YAe3f/jHjVWdU=
+			xj0cXcqpqMUdV3Tlu8HBZhQyckj6zBdDcyJi0G9rF+0=
 			</data>
 		</dict>
 		<key>Modules/FirebaseCoreInternal.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -144,7 +144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sXwAyfUGARR5MdWKO77xXRGqmB5xWckNExM7i6ueheY=
+			/k4rLa3aaxIEPXQ8XimXiXAgY7zonCPbtYVW8pXFGD0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

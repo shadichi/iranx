@@ -1,0 +1,1 @@
+ /Users/paliz1/Projects/iranexchange\ copy/src/.dart_tool/flutter_build/cb17e29912cbb09db5e280c503bfb8b6/dart_build_result.json:  /Users/paliz1/Flutter\ SDK/flutter/bin/cache/dart-sdk/version /Users/paliz1/Projects/iranexchange\ copy/src/.dart_tool/package_config.json /Users/paliz1/Projects/iranexchange\ copy/src/pubspec.yaml

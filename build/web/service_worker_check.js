@@ -1,6 +1,6 @@
 // Detects a new deployment by comparing version.json served by the host with
 // the version recorded when the app last loaded/applied an update.
-// Notifies the Flutter app via postMessage('NEW_VERSION_AVAILABLE').
+// Notifies the Flutter app via a global flag AND postMessage('NEW_VERSION_AVAILABLE').
 //
 // Note: since Flutter 3.44 flutter_service_worker.js skips waiting,
 // unregisters itself and force-reloads clients, so update detection must NOT
@@ -9,7 +9,8 @@
 var _versionStorageKey = 'iranexchange_deployed_version';
 var _updateNotified = false;
 var _lastCheckMs = 0;
-var _minCheckIntervalMs = 30000; // Dart polls every 5s; throttle real fetches.
+var _minCheckIntervalMs = 30000;
+window.__swUpdateAvailable = false;
 
 function _fetchVersionJson() {
   return fetch('version.json?v=' + Date.now(), { cache: 'no-store' })
@@ -46,9 +47,6 @@ function _versionParts(version) {
     .map(_numericPrefix);
 }
 
-// Compares two {version, build_number} objects. Returns 1 if [a] is newer,
-// -1 if older, 0 if equal. Compares "1.0.1" segment-wise, then build number
-// ("12-w" -> 12).
 function _compareDeployedVersions(a, b) {
   var aParts = _versionParts(a && a.version);
   var bParts = _versionParts(b && b.version);
@@ -77,7 +75,6 @@ function checkForServiceWorkerUpdate() {
     var storedVersion = _getStoredVersion();
 
     if (!storedVersion) {
-      // First ever visit: remember what we are running, nothing to announce.
       _setStoredVersion(currentVersion);
       return;
     }
@@ -89,25 +86,20 @@ function checkForServiceWorkerUpdate() {
     try {
       comparison = _compareDeployedVersions(versionInfo, JSON.parse(storedVersion));
     } catch (_) {
-      // Unparseable stored data: treat any difference as an upgrade.
       comparison = currentVersion === storedVersion ? 0 : 1;
     }
 
     if (comparison > 0 && !_updateNotified) {
-      // Server is strictly newer => show the update modal (once per page load).
       _updateNotified = true;
+      window.__swUpdateAvailable = true;
       _postMessage('NEW_VERSION_AVAILABLE');
     } else if (comparison < 0) {
-      // Deployed version went backwards (rollback): sync silently so we do
-      // not keep prompting or lose track of what is actually running.
       _setStoredVersion(currentVersion);
     }
   });
 }
 
 function activateWaitingServiceWorker() {
-  // Kept for API compatibility. Legacy (pre-3.44) registrations may still
-  // have a waiting worker; posting skipWaiting is harmless otherwise.
   if (!('serviceWorker' in navigator)) return;
 
   navigator.serviceWorker.getRegistration().then(function (registration) {
@@ -118,8 +110,6 @@ function activateWaitingServiceWorker() {
 }
 
 function stampLatestDeployedVersion() {
-  // Fetches the deployed version.json and records it as the version that is
-  // now running. Call before reloading so the next load does not re-prompt.
   return _fetchVersionJson().then(function (versionInfo) {
     if (versionInfo) _setStoredVersion(JSON.stringify(versionInfo));
   });
@@ -158,11 +148,16 @@ function clearServiceWorkersAndCachesThenReload() {
 
   Promise.all([unregisterPromise, clearCachesPromise, stampPromise]).finally(
     function () {
-      var currentUri = new URL(window.location.href);
-      currentUri.searchParams.set('v', Date.now().toString());
-      window.location.assign(currentUri.toString());
+      var baseHref = '/';
+      var baseEl = document.querySelector('base');
+      if (baseEl) baseHref = baseEl.getAttribute('href') || '/';
+      window.location.replace(baseHref + '?v=' + Date.now());
     },
   );
+}
+
+function isUpdateAvailable() {
+  return window.__swUpdateAvailable === true;
 }
 
 function _postMessage(type) {

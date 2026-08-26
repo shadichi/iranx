@@ -125,7 +125,7 @@ if(x==null)x=$.r=C.k
 x.L("assets_iran_exchange",y.h)
 A.bq(d)
 if($.cg==null)A.R("IranExchangeConfig is not initialized, call IranExchangeConfigManager.init() first")
-return A.mV(null,null,"assets/images/svgs/emptyorders.svg",A.m("no_order_found"))},
+return A.mW(null,null,"assets/images/svgs/emptyorders.svg",A.m("no_order_found"))},
 $S:68}
 B.c7J.prototype={
 $1(d){var x=null
@@ -142,4 +142,4 @@ x(B.c7K,A.eM)
 x(B.as_,A.a4)})()
 A.dg(b.typeUniverse,JSON.parse('{"we":{"F":[],"d":[]},"aH2":{"I":["we"]},"as_":{"a4":[],"d":[]}}'))
 var y={h:A.V("hK"),u:A.V("x<d>"),a:A.V("CR"),g:A.V("kB"),s:A.V("hi<l,kB>"),w:A.V("n"),e:A.V("l")};(function constants(){D.agF=new A.aC(0,16,0,0)})()};
-(a=>{a["4W7vggeFGxShPA6b3Mcx3bcAWB8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["uadlqIcvk85MZFZ7+fz3GaC5Sic="]=a.current})($__dart_deferred_initializers__);

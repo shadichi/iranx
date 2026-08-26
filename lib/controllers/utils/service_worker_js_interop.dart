@@ -14,6 +14,10 @@ external void checkForServiceWorkerUpdate(); ////یک تابع JavaScript با �
 @JS('activateWaitingServiceWorker')
 external void activateWaitingServiceWorker();
 
+/// Returns true if the JS side has detected a newer deployed version.
+@JS('isUpdateAvailable')
+external bool isUpdateAvailable();
+
 /// Clears SW registrations + browser caches, then reloads with cache-busting.
 @JS('clearServiceWorkersAndCachesThenReload')
 external void clearServiceWorkersAndCachesThenReload();

@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/mobile_scanner.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		/LtZ6j5qMsxp0Fc7OIhKosUY3nM=
+		QYdMQ80i3TrAuGctwTN/taJgp/E=
 		</data>
 		<key>Modules/mobile_scanner.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Modules/mobile_scanner.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		mI1iZYqQPSEoeTDAKJlpItKjS0g=
+		5VgKW7HvE1TaoGL/uNxisV6YaG0=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -109,7 +109,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qlSzS0dSWy8vHUozPEH3iTbpm2c18eM9bD5kEgXZo3I=
+			I4HkY5D33/6JUyUzqEYU3DmJ4K6BYYRYLYtgFeIeQj4=
 			</data>
 		</dict>
 		<key>Modules/mobile_scanner.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -130,7 +130,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DM95oFqaJv1H5MuCxHBY/A1bFGYopmWJZ4+jUXtIIF8=
+			Es84qj9JtAggE90MFlsWVccn15ShmCF/qaBDfAUCLd4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

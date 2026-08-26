@@ -16,7 +16,7 @@ var x=$.r
 if(x==null)x=$.r=B.k
 return new C.aCK(x.L("wallet_iran_exchange",y.m))}}
 C.aCK.prototype={
-bws(){var x=this.d.R8
+bwu(){var x=this.d.R8
 switch(x==null?null:x.c){case null:case void 0:return new A.jK().kt("waiting_to_pay")
 case!0:return new A.jK().kt("payed")
 case!1:return new A.jK().kt("expired_score")}},
@@ -141,7 +141,7 @@ else{w=w.ax
 u=w.ry
 if(u==null){u=w.p
 w=u==null?w.k3:u}else w=u
-w=s.M(w)}p.push(A.a1(A.a([B.v,A.S(A.a([A.y(x,k,k,k,k,w,k,k,k),new A.m3(v.bws(),k)],q),B.f,k,B.X,B.h,0,k),B.v],q),B.f,B.i,B.h,0,k,B.l))
+w=s.M(w)}p.push(A.a1(A.a([B.v,A.S(A.a([A.y(x,k,k,k,k,w,k,k,k),new A.m3(v.bwu(),k)],q),B.f,k,B.X,B.h,0,k),B.v],q),B.f,B.i,B.h,0,k,B.l))
 return new A.ao(j,A.ck(A.a([D.afs,new C.NW(i,t,k),B.v,new C.NW(h,p,k),D.FM,B.N],q),k,k,k,k,!0),k)},
 $S:80};(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(C.NX,A.F)
@@ -151,4 +151,4 @@ w(A.a4,[C.NW,C.amo,C.amp])})()
 A.dg(b.typeUniverse,JSON.parse('{"NX":{"F":[],"d":[]},"aCK":{"I":["NX"]},"NW":{"a4":[],"d":[]},"amo":{"a4":[],"d":[]},"amp":{"a4":[],"d":[]}}'))
 var y={p:A.V("x<fw>"),e:A.V("x<d>"),m:A.V("mG")};(function constants(){D.afs=new C.amo(null)
 D.FM=new C.amp(null)})()};
-(a=>{a["EwDb1S4fz6IFwlDDVdQ7oyjmuFg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["VaOX36DUSo+7LG2zKDBMldQDADw="]=a.current})($__dart_deferred_initializers__);

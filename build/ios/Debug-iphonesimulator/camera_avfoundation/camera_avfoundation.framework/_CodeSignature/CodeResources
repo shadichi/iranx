@@ -42,7 +42,7 @@
 		</data>
 		<key>Modules/camera_avfoundation.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		7G3psK3+xu2JtMaMhv74O5mSdFs=
+		ZSOyquUna/r7bNsLuWEIQlp5luM=
 		</data>
 		<key>Modules/camera_avfoundation.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/camera_avfoundation.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		HgkIZXmRcUfRiUvAAr6vRj11ak4=
+		HzvDleTpoZMmiuNvGohZ24ftbX4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -131,7 +131,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			S8AeVjmMZUviSYz/ozapdNV7tGFxWKPAEppsqQQYb3I=
+			5WxNAa9vBzizHDl+bSvk5YBoYzQBOIZL2PqREYyTECM=
 			</data>
 		</dict>
 		<key>Modules/camera_avfoundation.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -152,7 +152,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			M94Kioqk8j0FC9EKJGqgNEMQM1SXFqcvu7bvhBhee8U=
+			0T32Ll+47F3Z9M5ukX+6K1hJglDsZEW1bchIdrvnFMI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

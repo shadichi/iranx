@@ -27,6 +27,7 @@ class ServiceWorkerController {
   bool _listening = false;
   bool _isPromptVisible = false;
   bool _isReloadingForUpdate = false;
+  bool _hasShownUpdateThisSession = false;
   Timer? _periodicUpdateCheckTimer;
 
   // Desktop popup state
@@ -48,6 +49,7 @@ class ServiceWorkerController {
     (_) {
       print('🟡 SW: periodic check');
       checkForServiceWorkerUpdate();
+      _pollUpdateFlag();
     },
   );
 
@@ -80,12 +82,25 @@ class ServiceWorkerController {
 
     print('🚨 SW: NEW VERSION AVAILABLE');
 
-    if (_isPromptVisible) {
-      print('⚠️ SW: prompt already visible');
-      return;
-    }
+    _showUpdateModal();
+  });
+}
 
+  void _pollUpdateFlag() {
+    try {
+      if (isUpdateAvailable() && !_hasShownUpdateThisSession && !_isReloadingForUpdate) {
+        print('🟡 SW: poll detected update available');
+        _showUpdateModal();
+      }
+    } catch (_) {}
+  }
+
+  void _showUpdateModal() {
+    if (_isPromptVisible || _hasShownUpdateThisSession) return;
+    _hasShownUpdateThisSession = true;
     _isPromptVisible = true;
+
+    print('🚨 SW: showing update modal');
 
     Get.bottomSheet(
       ServiceWorkerConfigModal(
@@ -98,8 +113,7 @@ class ServiceWorkerController {
       print('🟠 SW: bottom sheet closed');
       _isPromptVisible = false;
     });
-  });
-}
+  }
 
   Future<void> reloadWebApp() async {
     customLogger.info('WebApp reload by user');
@@ -142,12 +156,7 @@ class ServiceWorkerController {
     } catch (_) {
       // Stamping is best-effort; still reload.
     }
-    final Uri currentUri = Uri.parse(web.window.location.href);
-    final Map<String, String> query = {
-      ...currentUri.queryParameters,
-      'v': DateTime.now().millisecondsSinceEpoch.toString(),
-    };
-    final Uri refreshedUri = currentUri.replace(queryParameters: query);
-    web.window.location.assign(refreshedUri.toString());
+    final baseHref = web.document.querySelector('base')?.getAttribute('href') ?? '/';
+    web.window.location.assign('$baseHref?v=${DateTime.now().millisecondsSinceEpoch}');
   }
 }

@@ -45,7 +45,7 @@ return A.e(u.e.RD(u.a.c).aE(new B.cpI(u),x.F),$async$Oe)
 case 2:u.C(new B.cpJ(u))
 return A.i(null,v)}})
 return A.j($async$Oe,v)},
-bgB(){var w,v=A.et(this.e.ok,new B.cpy())
+bgC(){var w,v=A.et(this.e.ok,new B.cpy())
 if(v!=null){w=x.w
 A.bO(A.N(["isComeFromPaymentStatus",!0],w,x.e),C.S,A.N(["symbol",v.b],w,x.b),"transactions")}else A.bO(null,C.S,C.ac,"wallet")},
 t(d){var w=this,v=null,u=A.u(d),t=w.d,s=$.dc()
@@ -70,8 +70,8 @@ q=x.u
 return A.hO(new A.ah(n,p,A.a1(A.a([A.ay(A.a1(A.a([w,C.v,u,C.A,A.W(p,p,C.j,p,p,new A.a3(r?t.k2:s,p,p,v,p,p,p,C.n),p,20,p,p,p,p,p,180),C.N],q),C.f,C.a3,C.h,0,p,C.l),1),D.e2],q),C.f,C.i,C.h,0,p,C.l),p))}}
 var z=a.updateTypes(["MD(A)"])
 B.cpK.prototype={
-$1(d){return this.aLO(d)},
-aLO(d){var w=0,v=A.k(x.v),u=this
+$1(d){return this.aLP(d)},
+aLP(d){var w=0,v=A.k(x.v),u=this
 var $async$$1=A.f(function(e,f){if(e===1)return A.h(f,v)
 for(;;)switch(w){case 0:w=2
 return A.e(u.a.Oe(),$async$$1)
@@ -84,8 +84,8 @@ w.d=!0
 w.f=!1},
 $S:0}
 B.cpI.prototype={
-$1(d){return this.aLN(d)},
-aLN(d){var w=0,v=A.k(x.F),u=this,t,s
+$1(d){return this.aLO(d)},
+aLO(d){var w=0,v=A.k(x.F),u=this,t,s
 var $async$$1=A.f(function(e,f){if(e===1)return A.h(f,v)
 for(;;)switch(w){case 0:s=u.a
 if(d!=null){s.x=d
@@ -115,7 +115,7 @@ B.cpF.prototype={
 $1(d){return E.a89},
 $S:z+0}
 B.cpC.prototype={
-$0(){return this.a.bgB()},
+$0(){return this.a.bgC()},
 $S:0}
 B.cpE.prototype={
 $1(d){return new A.eX(new B.cpz(this.a),!0,150,null)},
@@ -183,4 +183,4 @@ w(B.MD,A.a4)})()
 A.dg(b.typeUniverse,JSON.parse('{"wW":{"F":[],"d":[]},"aO0":{"I":["wW"]},"MD":{"a4":[],"d":[]}}'))
 var y={h:"IranExchangeConfig is not initialized, call IranExchangeConfigManager.init() first",e:"assets/images/svgs/wallet_charge_waiting.svg"}
 var x={h:A.V("hK"),u:A.V("x<d>"),F:A.V("aN"),w:A.V("n"),C:A.V("mG"),e:A.V("C"),b:A.V("@"),v:A.V("~")};(function constants(){E.a89=new B.MD(null)})()};
-(a=>{a["Bz45aO4QPL9nIqiOfh7jH0wZRsg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["fpA+fByWfYqUFsZzRBtxxSAPlNI="]=a.current})($__dart_deferred_initializers__);

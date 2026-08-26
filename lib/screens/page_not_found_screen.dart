@@ -36,7 +36,7 @@ class PageNotFoundScreen extends StatelessWidget {
             ),
             const SizedBox(height: 64),
             Text(
-              'page_not_found'.tr,
+              'version 40'.tr,
               style: theme.textTheme.bodyLarge,
               textAlign: TextAlign.center,
             ),

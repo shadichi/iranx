@@ -5,7 +5,7 @@ $.J()
 x=$.r
 if(x==null)x=$.r=D.k
 w=y.B
-w=new B.anp(x.L("server_iran_exchange",y.e),A.a([],y.u),A.mp(-1),A.a([],y.F),A.a([],y.A),A.a([],y.z),A.d0(null,null,null,y.X,y.x),new A.bG(w),new A.bG(w),!1,!1)
+w=new B.anp(x.L("server_iran_exchange",y.e),A.a([],y.u),A.mp(-1),A.a([],y.F),A.a([],y.A),A.a([],y.z),A.d_(null,null,null,y.X,y.x),new A.bG(w),new A.bG(w),!1,!1)
 w.eh()
 return w},
 anp:function anp(d,e,f,g,h,i,j,k,l,m,n){var _=this
@@ -99,8 +99,8 @@ x=d.length
 w=J.e8(x,y.y)
 for(v=0;v<x;++v)w[v]=!1
 this.ay=w},
-IS(d){return this.aML(d)},
-aML(d){var x=0,w=A.k(y.y),v,u=this,t,s,r,q
+IS(d){return this.aMM(d)},
+aMM(d){var x=0,w=A.k(y.y),v,u=this,t,s,r,q
 var $async$IS=A.f(function(e,f){if(e===1)return A.h(f,w)
 for(;;)switch(x){case 0:q={}
 q.a=!1
@@ -121,7 +121,7 @@ break
 case 1:return A.i(v,w)}})
 return A.j($async$IS,w)}}
 B.yn.prototype={
-byF(d){var x,w,v,u,t,s=this,r=s.d,q=null
+byH(d){var x,w,v,u,t,s=this,r=s.d,q=null
 if(r==null)r=q
 else{q=r.a
 x=r.b
@@ -142,7 +142,7 @@ B.tM.prototype={}
 B.anq.prototype={}
 B.k7.prototype={
 I(){return"StrapiFaqFilterType."+this.b},
-bPW(d){return"["+this.b+"][slug][$eq]="+d}}
+bPY(d){return"["+this.b+"][slug][$eq]="+d}}
 var z=a.updateTypes(["yn(@)","tM(@)"])
 B.b6X.prototype={
 $1(d){return"filters"+("["+d.a.b+"][slug][$eq]="+d.b)},
@@ -190,7 +190,7 @@ w(A.H,[B.yn,B.Os,B.tM,B.anq])
 x(B.k7,A.tg)})()
 A.dg(b.typeUniverse,JSON.parse('{"anp":{"at":[]}}'))
 var y=(function rtii(){var x=A.V
-return{J:x("yn"),K:x("Os"),v:x("tM"),B:x("bG<~>"),F:x("x<yn>"),A:x("x<Os>"),I:x("x<tM>"),u:x("x<C>"),z:x("x<~()?>"),j:x("O<@>"),x:x("O<~()>"),e:x("ng"),N:x("n"),y:x("C"),X:x("H?"),H:x("aU")}})();(function constants(){C.aiM=new A.aJ(59683,"Iconsax",null,!1)
+return{J:x("yn"),K:x("Os"),v:x("tM"),B:x("bG<~>"),F:x("x<yn>"),A:x("x<Os>"),I:x("x<tM>"),u:x("x<C>"),z:x("x<~()?>"),j:x("O<@>"),x:x("O<~()>"),e:x("nh"),N:x("n"),y:x("C"),X:x("H?"),H:x("aU")}})();(function constants(){C.aiM=new A.aJ(59683,"Iconsax",null,!1)
 C.aiN=new A.aJ(59687,"Iconsax",null,!1)
 C.aiO=new A.aJ(59689,"Iconsax",null,!1)
 C.aiP=new A.aJ(59691,"Iconsax",null,!1)
@@ -209,4 +209,4 @@ C.ajs=new A.aJ(60724,"Iconsax",null,!1)
 C.ajF=new A.aJ(61165,"Iconsax",null,!1)
 C.ajR=new A.aJ(61610,"Iconsax",null,!1)})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"dqQ","cSJ",()=>A.N(["MoneyRecive",D.wX,"MoneySend",D.wY,"DiscountShape",C.ajb,"FingerCricle",C.ajh,"AddCircle",E.pI,"AddSquare",D.H_,"Alarm",C.aiM,"AlignHorizontally",C.aiN,"AlignLeft",C.aiO,"AlignRight",C.aiP,"AlignVertically",C.aiQ,"ArrangeVertical",D.H0,"ArrowRotateLeft",C.ajF,"Bank",F.H3,"Bitcoin",C.wU,"BitcoinCard",C.aiU,"BuyCrypto",C.aiX,"Candle",C.aj0,"Candle2",C.aj_,"CardCoin",C.aj1,"Cardano",C.wU,"Chainlink",C.wU,"Chart",C.aj4,"Chart1",C.aj3,"Lock",C.ajs,"Wallet",C.ajR,"Wallet3",D.Hj],y.N,A.V("aJ")))})()};
-(a=>{a["jQ6qf3tpI51ycGbJeWdyurixxjA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["CSUXeM5UrCUICl+rs1RW0iNbCLQ="]=a.current})($__dart_deferred_initializers__);

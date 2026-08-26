@@ -5,7 +5,7 @@
   "packages": [
     {
       "name": "iranexchange",
-      "version": "1.0.1+11-w",
+      "version": "1.0.1+23-w",
       "dependencies": [
         "api_sentinel",
         "app_links",
