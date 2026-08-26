@@ -61,7 +61,7 @@ class _HomeBodyState extends State<HomeBody> {
               const HomeHeaderSection(),
               const SizedBox(height: 10),
               const FastAccessSection(),
-              Text('version 41'),
+              Text('version 42'),
               const SizedBox(height: 10),
               const CalculatorSection(),
               const SizedBox(height: 24),
